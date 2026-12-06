@@ -71,3 +71,7 @@ Bir insanı asıl karizmatik ve çekici yapan şey sürekli konuşan, her lafa a
 Zira hayat, ona sadece ağlayanlar için bir trajedi, ona aklıyla ve zekâsıyla gülümseyebilenler için zarif bir komedidir.
 
 *Kelam senin, meclis senin, zarafet seninledir.*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
